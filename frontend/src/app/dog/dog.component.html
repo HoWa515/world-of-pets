@@ -1,0 +1,9 @@
+<p>
+  Great! Here are many dog lovers as just you! <br />
+  Click to see more dogs: <button (click)="findDogs()">Find Dogs</button>
+</p>
+<div>
+  @for(dog of dogs; track dog.id){
+  <p>{{ dog.id }} {{ dog.name }} {{ dog.desc }}</p>
+  }
+</div>
